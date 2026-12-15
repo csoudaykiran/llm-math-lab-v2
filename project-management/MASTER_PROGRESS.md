@@ -5,3 +5,5 @@ Milestone 3 continuity revision: cat ID 17 and dog ID 23 → vectors [1,2] and [
 Continuity follow-up: removed unexplained toy terminology, added persistent running-example trail. Browser and deployment validation pending.
 Continuity expansion: five scenes including cosine geometry and 2×2 pairwise scores; module-level playback. Build/browser verification pending.
 Problem-first revision: contextual sentence hook, retrieval comparison motivation, explicit transpose rationale and score interpretation. Source review completed; browser verification pending.
+
+Ten-scene rebuild and review revision: final-step-only full math/code; distinct Q/K/V role cards; labeled score table; animated softmax input/function/output with stable formula and live numeric substitution; module playback controls. Source committed; build and browser verification pending. Next: verify mobile, animation sequencing, mathematical consistency and accessibility.
