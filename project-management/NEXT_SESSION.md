@@ -5,3 +5,5 @@ Review five-scene module and playback; then introduce learned Q/K/V projections.
 Review problem-first revision before introducing contextual Q/K/V. Preserve the distinction between search similarity and attention.
 
 Ten-scene rebuild and review revision: final-step-only full math/code; distinct Q/K/V role cards; labeled score table; animated softmax input/function/output with stable formula and live numeric substitution; module playback controls. Source committed; build and browser verification pending. Next: verify mobile, animation sequencing, mathematical consistency and accessibility.
+
+Query experiment revision: explain latent coordinates and post-projection intervention before controls; show original/current/delta scores. Final derivation uses labeled matrices, dimensions and sequential arrows from X through A×V. Live selected-token flow reveals stages in order. Do not assign invented semantic meanings to latent dimensions. Source committed; build/browser verification pending.
