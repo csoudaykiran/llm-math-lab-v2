@@ -1,0 +1,1 @@
+import test from 'node:test';import assert from 'node:assert/strict';import{parseRoute,routeFor}from'../src/engine/route.mjs';test('routes',()=>{assert.equal(parseRoute(routeFor(2),3),2);assert.equal(parseRoute('#/bad',3),1);assert.equal(parseRoute(routeFor(99),3),3);assert.equal(parseRoute(routeFor(0),3),1)});
