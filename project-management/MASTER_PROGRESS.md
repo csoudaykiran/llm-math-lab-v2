@@ -7,3 +7,5 @@ Continuity expansion: five scenes including cosine geometry and 2×2 pairwise sc
 Problem-first revision: contextual sentence hook, retrieval comparison motivation, explicit transpose rationale and score interpretation. Source review completed; browser verification pending.
 
 Ten-scene rebuild and review revision: final-step-only full math/code; distinct Q/K/V role cards; labeled score table; animated softmax input/function/output with stable formula and live numeric substitution; module playback controls. Source committed; build and browser verification pending. Next: verify mobile, animation sequencing, mathematical consistency and accessibility.
+
+Query experiment revision: explain latent coordinates and post-projection intervention before controls; show original/current/delta scores. Final derivation uses labeled matrices, dimensions and sequential arrows from X through A×V. Live selected-token flow reveals stages in order. Do not assign invented semantic meanings to latent dimensions. Source committed; build/browser verification pending.
