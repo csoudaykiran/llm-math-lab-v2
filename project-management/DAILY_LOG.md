@@ -1,0 +1,1 @@
+2026-12-15: initialized independent guided course scaffold.
