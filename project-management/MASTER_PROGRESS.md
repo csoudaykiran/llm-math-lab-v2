@@ -2,3 +2,4 @@
 Milestone 1: approved audit. Milestone 2: scaffold source. Build and browser verification pending. Milestones 3–6 not started. Legacy repository remains independent.
 Milestone 2 deployment READY. Milestone 3 initial shared SVG renderer, typed actors, sequential flows, metrics and playback committed. Browser verification pending.
 Milestone 3 continuity revision: cat ID 17 and dog ID 23 → vectors [1,2] and [3,4] → dot product 11. Source committed; deployment and browser review pending.
+Continuity follow-up: removed unexplained toy terminology, added persistent running-example trail. Browser and deployment validation pending.
