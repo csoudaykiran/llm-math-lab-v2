@@ -1,0 +1,4 @@
+- [x] Scaffold source
+- [ ] Verify build and preview
+- [ ] Browser and accessibility tests
+- [ ] Milestone 3 approval
