@@ -17,3 +17,6 @@
 - [x] Cosine direction explanation
 - [x] Animated 2×2 score matrix
 - [ ] Verify automatic advancement and mobile layout
+- [x] Explain practical need for pairwise scores and transpose
+- [x] Label each matrix comparison
+- [ ] Validate learner comprehension and browser playback
