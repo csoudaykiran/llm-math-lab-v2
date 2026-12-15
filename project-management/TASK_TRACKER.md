@@ -13,3 +13,7 @@
 - [x] Replace unexplained toy terminology
 - [x] Add running-example trail
 - [ ] Review updated story in browser
+- [x] Module-level playback source
+- [x] Cosine direction explanation
+- [x] Animated 2×2 score matrix
+- [ ] Verify automatic advancement and mobile layout
