@@ -2,3 +2,7 @@
 - [ ] Verify build and preview
 - [ ] Browser and accessibility tests
 - [ ] Milestone 3 approval
+- [x] Milestone 2 deployment ready
+- [x] Shared SVG scene and playback source
+- [ ] Verify animation in browser and reduced motion
+- [ ] Milestone 4 full eight-step lesson
