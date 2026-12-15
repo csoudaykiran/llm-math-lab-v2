@@ -6,3 +6,7 @@
 - [x] Shared SVG scene and playback source
 - [ ] Verify animation in browser and reduced motion
 - [ ] Milestone 4 full eight-step lesson
+- [x] Explain arbitrary token IDs and toy vocabulary
+- [x] Carry both word vectors through dot product
+- [x] Synchronize active flow explanation
+- [ ] Verify continuity and playback visually
