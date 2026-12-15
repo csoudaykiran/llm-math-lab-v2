@@ -1,3 +1,4 @@
 One idea per step; story first; one visual; direct manipulation; predict then reveal; math and code drawers; meaningful motion; accessible mobile layout. Do not copy AI Atlas assets or code.
 ## Continuity contract
 Use one running example across scenes. Introduce every number with its source, type and purpose before animation. Distinguish token ID 17 from vector [1, 2]. Preserve actor colors and values across steps. End each scene with a bridge to the next. Label toy values and distinguish raw scores from probabilities. Synchronize narration with packet movement; do not hide conceptual prerequisites.
+Use plain-language 'illustrative example' instead of unexplained 'toy'. Keep a compact running-example trail visible; never reveal a later result before its operation. Each step begins with the previous output and ends with a reason for the next step.
