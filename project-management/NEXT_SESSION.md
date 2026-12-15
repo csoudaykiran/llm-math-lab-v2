@@ -1,0 +1,1 @@
+Stop after milestone 2 for approval. Next milestone: shared SVG scene engine.
