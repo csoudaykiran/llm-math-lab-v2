@@ -10,3 +10,6 @@
 - [x] Carry both word vectors through dot product
 - [x] Synchronize active flow explanation
 - [ ] Verify continuity and playback visually
+- [x] Replace unexplained toy terminology
+- [x] Add running-example trail
+- [ ] Review updated story in browser
