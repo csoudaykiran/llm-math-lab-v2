@@ -20,3 +20,5 @@
 - [x] Explain practical need for pairwise scores and transpose
 - [x] Label each matrix comparison
 - [ ] Validate learner comprehension and browser playback
+
+Ten-scene rebuild and review revision: final-step-only full math/code; distinct Q/K/V role cards; labeled score table; animated softmax input/function/output with stable formula and live numeric substitution; module playback controls. Source committed; build and browser verification pending. Next: verify mobile, animation sequencing, mathematical consistency and accessibility.
