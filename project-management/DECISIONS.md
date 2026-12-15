@@ -1,0 +1,1 @@
+Separate repository approved. React/Vite/TypeScript, hash routes, original midnight/mint palette. Stub chapter only.
