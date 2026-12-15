@@ -1,0 +1,1 @@
+One idea per step; story first; one visual; direct manipulation; predict then reveal; math and code drawers; meaningful motion; accessible mobile layout. Do not copy AI Atlas assets or code.
