@@ -1,0 +1,1 @@
+export function parseRoute(hash,count){const m=/^#\/self-attention\/(\d+)$/.exec(hash);return m?Math.max(1,Math.min(count,Number(m[1]))):1} export const routeFor=n=>'#/self-attention/'+n;
